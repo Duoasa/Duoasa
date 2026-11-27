@@ -12,11 +12,11 @@ I have a background in computer science and over five years of experience in UI/
 
 | Project | Description |
 | --- | --- |
-| [QuotaView](https://github.com/Duoasa/QuotaView) | A Dynamic Island for AI agents on macOS, with a lighter Windows edition. Track multiple agents, handle supported approvals, and keep available quota and token usage in view. |
-| [DeepViewer](https://github.com/Duoasa/DeepViewer) | An agent workspace built for designers on DeepSeek Harness, with native DSH-to-Figma. Explore ideas, create editable Figma designs, work with assets, and build runnable prototypes. |
-| [DSH-to-Figma](https://github.com/Duoasa/DSH-to-Figma) | Read, create, and edit Figma designs through natural language in DeepSeek Harness, including components, variables, native animation where supported, screenshots, and asset export. Local mode uses no official Figma MCP call quota. |
-| [Duoasa Design](https://github.com/Duoasa/Duoasa-Design) | My design portfolio, built with Codex, WebGL motion, and rule-driven workflows to turn design ideas into a working website. |
-| [interactive-component-integration](https://github.com/Duoasa/interactive-component-integration) | A Skill for Codex and DSH to integrate Canvas, WebGL, shaders, and interactive effects faithfully, preserving the source rendering pipeline with scoped integration and visual verification. |
+| [QuotaView](https://github.com/Duoasa/QuotaView) | A multi-agent Dynamic Island for macOS, with a lighter Windows edition. Track 11 coding agents, plan progress, inline prompts and approvals, and live quota and token usage across providers. |
+| [DSH-to-Figma](https://github.com/Duoasa/DSH-to-Figma) | Connect DeepSeek Harness to Figma via a local plugin by default (with official MCP fallback). Read, create, and edit components, variables, native animation, screenshots, and assets through natural language without consuming Figma MCP quota. |
+| [antigravity-quantum-pixel-picker](https://github.com/Duoasa/antigravity-quantum-pixel-picker) | A native-aligned custom model and thinking-level selector for Google Antigravity, featuring a QuotaView-inspired WebGL2 quantum pixel slider, magnetic drag interaction, and zero-patch installation. |
+| [Figmote](https://github.com/Duoasa/Figmote) | Connect terminal-capable AI agents like Codex and Claude Code to Figma through a local plugin. Unlimited natural-language canvas reads and edits with zero Figma MCP quota usage. |
+| [Duoasa-skill](https://github.com/Duoasa/Duoasa-skill) | Distilling the essence of generations of design masters into one universal parameter — works with any AI model. See the README for the core parameter. |
 
 <a href="https://ghfind.com/u/duoasa?ref=badge">
   <picture>

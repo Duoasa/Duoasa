@@ -12,11 +12,11 @@
 
 | 项目 | 简介 |
 | --- | --- |
-| [QuotaView](https://github.com/Duoasa/QuotaView) | 面向 AI Agent 的 macOS 灵动岛，并提供 Windows 轻量版。集中跟踪多个 Agent 的任务、处理支持的审批操作，查看可用额度与 Token 用量。 |
-| [DeepViewer](https://github.com/Duoasa/DeepViewer) | 基于 DeepSeek Harness、为设计师打造的 Agent 工作空间，原生集成 DSH-to-Figma，串联创意探索、可编辑 Figma 设计、素材处理与可运行原型。 |
-| [DSH-to-Figma](https://github.com/Duoasa/DSH-to-Figma) | 让 DeepSeek Harness 用自然语言读取、创建和编辑 Figma 设计，涵盖组件、变量、编辑器支持的原生动效、截图与素材导出。本地模式不消耗官方 Figma MCP 调用额度。 |
-| [Duoasa Design](https://github.com/Duoasa/Duoasa-Design) | 用 Codex、WebGL 动效和规则驱动工作流构建的个人设计作品集，探索从设计想法到可运行网站的完整过程。 |
-| [interactive-component-integration](https://github.com/Duoasa/interactive-component-integration) | 面向 Codex 与 DSH 的交互组件集成 Skill，忠实集成 Canvas、WebGL、着色器与交互效果，保留源组件的渲染流程，并约束集成范围、进行视觉验证。 |
+| [QuotaView](https://github.com/Duoasa/QuotaView) | 面向 AI Agent 的 macOS 灵动岛，并提供 Windows 轻量版。统一跟踪 11 个主流 Agent 的任务与计划进度，支持岛内问答、审批与多平台实时额度、Token 用量查询。 |
+| [DSH-to-Figma](https://github.com/Duoasa/DSH-to-Figma) | 连接 DeepSeek Harness 与 Figma 的原生插件，默认采用本地链路并用自然语言读取、创建和编辑设计（涵盖组件、变量、原生动效、截图与素材导出），保留官方 MCP 接入，本地模式不消耗官方 Figma MCP 调用额度。 |
+| [antigravity-quantum-pixel-picker](https://github.com/Duoasa/antigravity-quantum-pixel-picker) | 为 Google Antigravity 打造的原生风格模型与思考档位选择器，内置 QuotaView 同款 WebGL2 量子像素滑块、强磁吸拖拽手感与零改包常驻安装。 |
+| [Figmote](https://github.com/Duoasa/Figmote) | 连接 Codex、Claude Code 等本机 Agent 与 Figma 的本地插件桥梁，通过自然语言无限次读写画板，不消耗官方 Figma MCP 调用额度。 |
+| [Duoasa-skill](https://github.com/Duoasa/Duoasa-skill) | 蒸馏历代设计大师的内核，全模型通用，核心参数见 README。 |
 
 <a href="https://ghfind.com/u/duoasa?ref=badge">
   <picture>
