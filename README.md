@@ -12,7 +12,7 @@ I have a background in computer science and over five years of experience in UI/
 
 | Project | Description |
 | --- | --- |
-| [QuotaView](https://github.com/Duoasa/QuotaView) | A multi-agent Dynamic Island for macOS, with a lighter Windows edition. Track 11 coding agents, plan progress, inline prompts and approvals, and live quota and token usage across providers. |
+| [QuotaView](https://quotaview.app/) ([GitHub](https://github.com/Duoasa/QuotaView)) | A native Swift & Metal Dynamic Island for macOS 14+ (with a lighter open-source Windows edition). Track 17 AI coding agents, plan progress, inline approvals, and live quota & token usage across providers. |
 | [DSH-to-Figma](https://github.com/Duoasa/DSH-to-Figma) | Connect DeepSeek Harness to Figma via a local plugin by default (with official MCP fallback). Read, create, and edit components, variables, native animation, screenshots, and assets through natural language without consuming Figma MCP quota. |
 | [antigravity-quantum-pixel-picker](https://github.com/Duoasa/antigravity-quantum-pixel-picker) | A native-aligned custom model and thinking-level selector for Google Antigravity, featuring a QuotaView-inspired WebGL2 quantum pixel slider, magnetic drag interaction, and zero-patch installation. |
 | [Figmote](https://github.com/Duoasa/Figmote) | Connect terminal-capable AI agents like Codex and Claude Code to Figma through a local plugin. Unlimited natural-language canvas reads and edits with zero Figma MCP quota usage. |
